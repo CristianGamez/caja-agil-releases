@@ -2,5 +2,5 @@
   "versionCode": 7,
   "versionName": "1.0.6",
   "apkUrl": "https://github.com/CristianGamez/caja-agil-releases/releases/download/v1.0.6/app-release.apk",
-  "notes": ""
+  "notes": "Ahora al buscar actualizaciones se indica claramente si ya tienes la versión más reciente o si no hay conexión. En Configuración puedes ver la versión instalada."
 }
