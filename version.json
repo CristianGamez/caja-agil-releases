@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.0.6",
-  "apkUrl": "https://github.com/CristianGamez/caja-agil-releases/releases/download/v1.0.6/app-release.apk",
-  "notes": "Ahora al buscar actualizaciones se indica claramente si ya tienes la versión más reciente o si no hay conexión. En Configuración puedes ver la versión instalada."
+  "versionCode": 8,
+  "versionName": "1.0.7",
+  "apkUrl": "https://github.com/CristianGamez/caja-agil-releases/releases/download/v1.0.7/app-release.apk",
+  "notes": "Corrige la impresión de facturas cuando la impresora Bluetooth se desconecta: ahora la app se vuelve a conectar sola y reintenta. Si no imprime, muestra el motivo."
 }
