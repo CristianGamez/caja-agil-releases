@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.0.8",
-  "apkUrl": "https://github.com/CristianGamez/caja-agil-releases/releases/download/v1.0.8/app-release.apk",
-  "notes": "Corrige la impresión de facturas cuando un nombre de producto tiene caracteres especiales, como los puntos suspensivos. Además, la app vuelve a conectar la impresora sola si el Bluetooth se cayó."
+  "versionCode": 10,
+  "versionName": "1.0.9",
+  "apkUrl": "https://github.com/CristianGamez/caja-agil-releases/releases/download/v1.0.9/app-release.apk",
+  "notes": "Al imprimir varias copias, la app pregunta antes de cada una para que puedas rasgar la anterior. Corrige también la impresión de facturas con nombres de producto con caracteres especiales."
 }
